@@ -1,0 +1,29 @@
+# Local IDE / editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Build and temporary output
+build/
+obj/
+Debug/
+Release/
+*.log
+*.tmp
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Sensitive signing material (certificate / signing key): XXX-XXX-XXX
+*.p12
+*.pfx
+*.key
+*.mobileprovision
+
+# Reference copies of other projects (never published)
+Copia de */
+Backup_old/
